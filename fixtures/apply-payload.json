@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "board_id": "example",
+  "revision": 1,
+  "ops": [
+    {
+      "op": "upsert_human",
+      "id": "you",
+      "name": "You",
+      "title": "Account owner"
+    },
+    {
+      "op": "upsert_bot",
+      "id": "chief-of-staff",
+      "name": "Chief of Staff",
+      "description": "Routes work and applies graph ops.",
+      "title": "Coordinator",
+      "status": "active"
+    },
+    {
+      "op": "upsert_bot",
+      "id": "research",
+      "name": "Research",
+      "description": "Deep research and briefing.",
+      "title": "Specialist",
+      "status": "active"
+    },
+    {
+      "op": "upsert_bot",
+      "id": "writer",
+      "name": "Writer",
+      "description": "Drafts and edits.",
+      "title": "Specialist",
+      "status": "active"
+    },
+    {
+      "op": "upsert_bot",
+      "id": "ops",
+      "name": "Ops",
+      "description": "Follow-ups and reminders.",
+      "title": "Specialist",
+      "status": "active"
+    },
+    {
+      "op": "upsert_group",
+      "id": "war-room",
+      "name": "War room",
+      "member_ids": ["research", "writer", "ops"],
+      "status": "active"
+    },
+    {
+      "op": "set_reports_to",
+      "from": "chief-of-staff",
+      "to": "you"
+    },
+    {
+      "op": "set_handoff",
+      "from": "research",
+      "to": "writer",
+      "note": "Pass briefings for drafting"
+    }
+  ]
+}
