@@ -36,7 +36,6 @@ npm-*.log
 *.log
 
 # local package tarballs / extract caches
-/_tarballs/
 
 # env files — never commit secrets
 .env*
@@ -65,4 +64,3 @@ npm-install-out.txt
 *.tsbuildinfo
 next-env.d.ts
 
-npm-next-out.txt
